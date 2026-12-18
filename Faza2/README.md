@@ -9,10 +9,11 @@ ostanek max|b - A T| manjsi od tolerance (racuna se vsakih 10 iteracij).
 - src/main.cpp - glavni program, merjenje casa
 
 ## Prevajanje
-    g++ -std=c++17 -Wall -O3 src/main.cpp src/jedro.cpp -o jedro.
-
+    g++ -std=c++17 -Wall -O3 src\main.cpp src\jedro.cpp -o jedro.exe
+    
 ## Zagon
-    jedro A.bin b.bin lopatica_mreza.txt [tol] [maxit]
+    .\jedro.exe A.bin b.bin lopatica_mreza.txt
+    
 Privzeto tol = 1e-6, maxit = 2000000.
 
 Izhod: rezultat_GS.txt, rezultat_Jacobi.txt (ID x y T) in rezultat.vtk za ParaView.
